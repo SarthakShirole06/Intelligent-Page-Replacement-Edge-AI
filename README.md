@@ -42,8 +42,16 @@ The project is modularized into four key system components:
 ## 📊 Benchmarking Results
 The simulator runs two distinct tests to validate the stability and performance of the algorithm:
 * **Test 1 (AI Workload):** The Smart-AI policy reduces page faults by **~45%** (from 2200 down to 1200 faults) by safely prioritizing weights over sequential inputs.
-* **Test 2 (Control Variable):** When fed standard, non-AI random desktop data, the Smart-AI policy intelligently detects the lack of AI signatures and falls back to standard LRU behavior. This proves the algorithm is 100% safe for general OS use.
+  
+<p align="center">
+  <img src="ai_graph.png" alt="AI Workload Graph" width="600"/>
+</p>
 
+* **Test 2 (Control Variable):** When fed standard, non-AI random desktop data, the Smart-AI policy intelligently detects the lack of AI signatures and falls back to standard LRU behavior. This proves the algorithm is 100% safe for general OS use.
+  
+<p align="center">
+  <img src="random_graph.png" alt="Random Workload Graph" width="600"/>
+</p>
 ---
 
 ## 🚀 How to Run the Simulation
